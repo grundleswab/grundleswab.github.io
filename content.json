@@ -1,0 +1,248 @@
+{
+  "source": "https://swab.works/",
+  "scrapedAt": "2026-12-14T20:59:36.163Z",
+  "logo": "assets/img/logo-mark.webp",
+  "completed": {
+    "title": "completed projects",
+    "description": "Portfolio of finished CAD projects turned 3D print or other media with a focus on mechanical keyboards and artisan keycaps. FDM and SLA printers are used in all personal projects, and are completed using PLA/PLA+, TPU 95A, and UV resins.",
+    "image": "assets/img/completed-hero.webp"
+  },
+  "projects": [
+    {
+      "title": "Doorstop version 2",
+      "slug": "doorstop-v2",
+      "description": "",
+      "images": [
+        {
+          "src": "assets/img/doorstop-v2-1.webp",
+          "alt": "Doorstop version 2 — view 1",
+          "originalUrl": "https://swab.works/cdn/shop/files/PXL_20240817_214740982_1600x.jpg?v=1771356720"
+        },
+        {
+          "src": "assets/img/doorstop-v2-2.webp",
+          "alt": "Doorstop version 2 — view 2",
+          "originalUrl": "https://swab.works/cdn/shop/files/PXL_20240817_214844180_1600x.jpg?v=1771357054"
+        },
+        {
+          "src": "assets/img/doorstop-v2-3.webp",
+          "alt": "Doorstop version 2 — view 3",
+          "originalUrl": "https://swab.works/cdn/shop/files/PXL_20240817_215236560_1600x.jpg?v=1771357070"
+        }
+      ]
+    },
+    {
+      "title": "Bag 40 - Shoulder or arm-carry ortholinear keyboard",
+      "slug": "bag-40",
+      "description": "",
+      "images": [
+        {
+          "src": "assets/img/bag-40-1.webp",
+          "alt": "Bag 40 - Shoulder or arm-carry ortholinear keyboard — view 1",
+          "originalUrl": "https://swab.works/cdn/shop/files/PXL_20250118_191144230_1600x.jpg?v=1771363300"
+        },
+        {
+          "src": "assets/img/bag-40-2.webp",
+          "alt": "Bag 40 - Shoulder or arm-carry ortholinear keyboard — view 2",
+          "originalUrl": "https://swab.works/cdn/shop/files/PXL_20240721_195456230_1600x.jpg?v=1771363633"
+        },
+        {
+          "src": "assets/img/bag-40-3.webp",
+          "alt": "Bag 40 - Shoulder or arm-carry ortholinear keyboard — view 3",
+          "originalUrl": "https://swab.works/cdn/shop/files/PXL_20240721_202028281_1600x.jpg?v=1771363961"
+        }
+      ]
+    },
+    {
+      "title": "Printable TPU strap system",
+      "slug": "tpu-strap",
+      "description": "",
+      "images": [
+        {
+          "src": "assets/img/tpu-strap-1.webp",
+          "alt": "Printable TPU strap system — view 1",
+          "originalUrl": "https://swab.works/cdn/shop/files/PXL_20240721_203253047.MP_1600x.jpg?v=1771364141"
+        },
+        {
+          "src": "assets/img/tpu-strap-2.webp",
+          "alt": "Printable TPU strap system — view 2",
+          "originalUrl": "https://swab.works/cdn/shop/files/PXL_20240721_185414254_1600x.jpg?v=1771364148"
+        },
+        {
+          "src": "assets/img/tpu-strap-3.webp",
+          "alt": "Printable TPU strap system — view 3",
+          "originalUrl": "https://swab.works/cdn/shop/files/PXL_20240721_184826360_1600x.jpg?v=1771364145"
+        }
+      ]
+    },
+    {
+      "title": "18-carat gold spacebar modelled for and processed by Keycap Quarry",
+      "slug": "gold-spacebar",
+      "description": "",
+      "images": [
+        {
+          "src": "assets/img/gold-spacebar-1.webp",
+          "alt": "18-carat gold spacebar modelled for and processed by Keycap Quarry — view 1",
+          "originalUrl": "https://swab.works/cdn/shop/files/cherry_spacebar_-_simplified_interior_v9_1600x.png?v=1771382436"
+        },
+        {
+          "src": "assets/img/gold-spacebar-2.webp",
+          "alt": "18-carat gold spacebar modelled for and processed by Keycap Quarry — view 2",
+          "originalUrl": "https://swab.works/cdn/shop/files/cherry_spacebar_-_simplified_interior_v9_2_1600x.png?v=1771382935"
+        },
+        {
+          "src": "assets/img/gold-spacebar-3.webp",
+          "alt": "18-carat gold spacebar modelled for and processed by Keycap Quarry — view 3",
+          "originalUrl": "https://swab.works/cdn/shop/files/Capture3_1600x.jpg?v=1771365162"
+        }
+      ]
+    },
+    {
+      "title": "Doorstop version 1",
+      "slug": "doorstop-v1",
+      "description": "",
+      "images": [
+        {
+          "src": "assets/img/doorstop-v1-1.webp",
+          "alt": "Doorstop version 1 — view 1",
+          "originalUrl": "https://swab.works/cdn/shop/files/PXL_20240721_203400398_1600x.jpg?v=1771365523"
+        },
+        {
+          "src": "assets/img/doorstop-v1-2.webp",
+          "alt": "Doorstop version 1 — view 2",
+          "originalUrl": "https://swab.works/cdn/shop/files/PXL_20240721_203430045_1600x.jpg?v=1771365527"
+        },
+        {
+          "src": "assets/img/doorstop-v1-3.webp",
+          "alt": "Doorstop version 1 — view 3",
+          "originalUrl": "https://swab.works/cdn/shop/files/PXL_20240721_203448382_1600x.jpg?v=1771365531"
+        }
+      ]
+    },
+    {
+      "title": "0M0 - SLA-printed keycap with multiple parts",
+      "slug": "0m0-keycap",
+      "description": "",
+      "images": [
+        {
+          "src": "assets/img/0m0-keycap-1.webp",
+          "alt": "0M0 - SLA-printed keycap with multiple parts — view 1",
+          "originalUrl": "https://swab.works/cdn/shop/files/PXL_20250616_160445297_1600x.jpg?v=1771368362"
+        },
+        {
+          "src": "assets/img/0m0-keycap-2.webp",
+          "alt": "0M0 - SLA-printed keycap with multiple parts — view 2",
+          "originalUrl": "https://swab.works/cdn/shop/files/PXL_20250616_160618872_1600x.jpg?v=1771368363"
+        },
+        {
+          "src": "assets/img/0m0-keycap-3.webp",
+          "alt": "0M0 - SLA-printed keycap with multiple parts — view 3",
+          "originalUrl": "https://swab.works/cdn/shop/files/Capture4_1600x.jpg?v=1771368420"
+        }
+      ]
+    },
+    {
+      "title": "Box of Chocolates macropad designed around PCB and mounting plate by smollchungus.mk",
+      "slug": "box-of-chocolates",
+      "description": "",
+      "images": [
+        {
+          "src": "assets/img/box-of-chocolates-1.webp",
+          "alt": "Box of Chocolates macropad designed around PCB and mounting plate by smollchungus.mk — view 1",
+          "originalUrl": "https://swab.works/cdn/shop/files/PXL_20220218_212851307.MP_1600x.jpg?v=1771369922"
+        },
+        {
+          "src": "assets/img/box-of-chocolates-2.webp",
+          "alt": "Box of Chocolates macropad designed around PCB and mounting plate by smollchungus.mk — view 2",
+          "originalUrl": "https://swab.works/cdn/shop/files/PXL_20220218_212630816_1600x.jpg?v=1771369922"
+        },
+        {
+          "src": "assets/img/box-of-chocolates-3.webp",
+          "alt": "Box of Chocolates macropad designed around PCB and mounting plate by smollchungus.mk — view 3",
+          "originalUrl": "https://swab.works/cdn/shop/files/PXL_20220218_212343484.MP_1600x.jpg?v=1771369921"
+        }
+      ]
+    }
+  ],
+  "concepts": {
+    "title": "concepts and designs",
+    "description": "Portfolio of projects in varying stages of completeness or simply concepts for future projects.",
+    "image": "assets/img/concept-hero.webp",
+    "images": [
+      {
+        "src": "assets/img/concept-01.webp",
+        "alt": "Concept and design study 1",
+        "originalUrl": "https://swab.works/cdn/shop/files/PXL_20221127_180352014_1cdd789e-1519-4033-8158-4bc05663e0f0_1600x.jpg?v=1771368520"
+      },
+      {
+        "src": "assets/img/concept-02.webp",
+        "alt": "Concept and design study 2",
+        "originalUrl": "https://swab.works/cdn/shop/files/PXL_20240721_203538130_1600x.jpg?v=1771365786"
+      },
+      {
+        "src": "assets/img/concept-03.webp",
+        "alt": "Concept and design study 3",
+        "originalUrl": "https://swab.works/cdn/shop/files/omo_cap_v1_2_1600x.png?v=1771368915"
+      },
+      {
+        "src": "assets/img/concept-04.webp",
+        "alt": "Concept and design study 4",
+        "originalUrl": "https://swab.works/cdn/shop/files/kcq_flat_official_sleeved_v14_1600x.png?v=1771378328"
+      },
+      {
+        "src": "assets/img/concept-05.webp",
+        "alt": "Concept and design study 5",
+        "originalUrl": "https://swab.works/cdn/shop/files/PXL_20260218_011228383_1600x.jpg?v=1771377258"
+      },
+      {
+        "src": "assets/img/concept-06.webp",
+        "alt": "Concept and design study 6",
+        "originalUrl": "https://swab.works/cdn/shop/files/PXL_20240721_203828480_1600x.jpg?v=1771365786"
+      },
+      {
+        "src": "assets/img/concept-07.webp",
+        "alt": "Concept and design study 7",
+        "originalUrl": "https://swab.works/cdn/shop/files/PXL_20221025_003545029.MP_1600x.jpg?v=1771372954"
+      },
+      {
+        "src": "assets/img/concept-08.webp",
+        "alt": "Concept and design study 8",
+        "originalUrl": "https://swab.works/cdn/shop/files/cherry_spacebar_-_name_2024-Feb-25_09-40-40PM-000_CustomizedView5606597921_1600x.png?v=1771378164"
+      },
+      {
+        "src": "assets/img/concept-09.webp",
+        "alt": "Concept and design study 9",
+        "originalUrl": "https://swab.works/cdn/shop/files/PXL_20220512_134255519_1600x.jpg?v=1771372954"
+      },
+      {
+        "src": "assets/img/concept-10.webp",
+        "alt": "Concept and design study 10",
+        "originalUrl": "https://swab.works/cdn/shop/files/IMG-20260210-WA0052_1600x.jpg?v=1771379280"
+      },
+      {
+        "src": "assets/img/concept-11.webp",
+        "alt": "Concept and design study 11",
+        "originalUrl": "https://swab.works/cdn/shop/files/kcq_cherry01_2_1600x.png?v=1771379280"
+      },
+      {
+        "src": "assets/img/concept-12.webp",
+        "alt": "Concept and design study 12",
+        "originalUrl": "https://swab.works/cdn/shop/files/PXL_20240307_023032735_1600x.jpg?v=1771379281"
+      },
+      {
+        "src": "assets/img/concept-13.webp",
+        "alt": "Concept and design study 13",
+        "originalUrl": "https://swab.works/cdn/shop/files/d1p_macropad_1_v6_1600x.png?v=1771379724"
+      },
+      {
+        "src": "assets/img/concept-14.webp",
+        "alt": "Concept and design study 14",
+        "originalUrl": "https://swab.works/cdn/shop/files/PXL_20220510_072001769_3428ec44-8085-47fd-ae48-70c092d43cbb_1600x.jpg?v=1771379462"
+      },
+      {
+        "src": "assets/img/concept-15.webp",
+        "alt": "Concept and design study 15",
+        "originalUrl": "https://swab.works/cdn/shop/files/PXL_20220510_073601548_e70351a7-772b-4ae1-9153-49e2315e7abc_1600x.jpg?v=1771379462"
+      }
+    ]
+  }
+}
