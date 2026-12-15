@@ -605,6 +605,19 @@ button {
   font-weight: 700;
 }
 
+.process-list {
+  margin: 4px 0 0;
+  padding-left: 1.1em;
+  color: var(--text-bright);
+  font-size: 0.8rem;
+  font-weight: 700;
+  list-style: disc;
+}
+
+.process-list li + li {
+  margin-top: 2px;
+}
+
 /* Project cards */
 
 .project-list {
