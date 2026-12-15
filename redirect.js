@@ -2,6 +2,7 @@
 (() => {
   const path = location.pathname;
   if (path === '/callbox' || path.startsWith('/callbox/')) {
-    location.replace('https://call.swab.party' + path + location.search + location.hash);
+    const rest = path.replace(/^\/callbox(?=\/|$)/, '') || '/';
+    location.replace('https://call.swab.party' + rest + location.search + location.hash);
   }
 })();
