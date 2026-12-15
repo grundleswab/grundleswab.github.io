@@ -857,15 +857,7 @@ button {
   padding: clamp(24px, 5vw, 44px);
   border: 2px solid var(--line-strong);
   border-radius: var(--radius);
-  background:
-    repeating-linear-gradient(
-      0deg,
-      transparent 0,
-      transparent 23px,
-      rgba(var(--accent-rgb), 0.045) 23px,
-      rgba(var(--accent-rgb), 0.045) 24px
-    ),
-    var(--panel);
+  background: var(--panel);
   box-shadow: var(--shadow);
   display: flex;
   flex-wrap: wrap;
