@@ -829,8 +829,8 @@ button {
 /* Callbox CTA */
 
 .callbox-cta {
-  width: min(var(--max), calc(100% - 2 * clamp(18px, 4vw, 42px)));
-  margin: clamp(64px, 9vw, 108px) auto 0;
+  width: 100%;
+  margin: clamp(64px, 9vw, 108px) 0 0;
   padding: clamp(24px, 5vw, 44px);
   border: 2px solid var(--line-strong);
   border-radius: var(--radius);
