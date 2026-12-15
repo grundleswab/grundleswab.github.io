@@ -107,6 +107,15 @@
   const dots = [...document.querySelectorAll('.callbox-status')];
   if (!dots.length) return;
 
+  const CALLBOX_ORIGIN = 'https://call.swab.party';
+  const HEALTH_URL = `${CALLBOX_ORIGIN}/healthz`;
+  const WS_URL = `${CALLBOX_ORIGIN.replace(/^http/i, 'ws')}/ws`;
+
+  let socket = null;
+  let retryTimer = null;
+  let attempt = 0;
+  let liveConnected = false;
+
   const setStatus = (online, checking = false) => {
     const label = checking
       ? 'Callbox status: checking'
@@ -121,9 +130,15 @@
     }
   };
 
+  const applySnapshot = (snapshot) => {
+    if (snapshot && typeof snapshot.hostOnline === 'boolean') {
+      setStatus(snapshot.hostOnline);
+    }
+  };
+
   async function refreshCallboxStatus() {
     try {
-      const response = await fetch('https://call.swab.party/healthz', { cache: 'no-store' });
+      const response = await fetch(HEALTH_URL, { cache: 'no-store' });
       if (!response.ok) throw new Error(`status ${response.status}`);
       const data = await response.json();
       setStatus(Boolean(data.hostOnline));
@@ -132,10 +147,76 @@
     }
   }
 
-  refreshCallboxStatus();
-  setInterval(refreshCallboxStatus, 20000);
+  function scheduleLiveReconnect() {
+    if (retryTimer) return;
+    attempt += 1;
+    const delay = Math.min(15000, 800 * 2 ** Math.min(attempt - 1, 4));
+    retryTimer = setTimeout(() => {
+      retryTimer = null;
+      connectLiveStatus();
+    }, delay);
+  }
+
+  function connectLiveStatus() {
+    if (socket && (socket.readyState === WebSocket.OPEN || socket.readyState === WebSocket.CONNECTING)) {
+      return;
+    }
+    try {
+      socket = new WebSocket(WS_URL);
+    } catch {
+      scheduleLiveReconnect();
+      return;
+    }
+
+    socket.addEventListener('open', () => {
+      attempt = 0;
+      liveConnected = true;
+      try {
+        socket.send(JSON.stringify({ type: 'hello', role: 'visitor', name: 'Status probe' }));
+      } catch {
+        /* ignore */
+      }
+      refreshCallboxStatus();
+    });
+
+    socket.addEventListener('message', (event) => {
+      let message;
+      try {
+        message = JSON.parse(event.data);
+      } catch {
+        return;
+      }
+      if (message.type === 'welcome') {
+        applySnapshot(message.snapshot);
+      } else if (message.type === 'snapshot') {
+        applySnapshot(message);
+      }
+    });
+
+    socket.addEventListener('close', () => {
+      socket = null;
+      liveConnected = false;
+      setStatus(false);
+      scheduleLiveReconnect();
+    });
+
+    socket.addEventListener('error', () => {
+      /* close follows */
+    });
+  }
+
+  connectLiveStatus();
+  setInterval(() => {
+    if (!liveConnected) refreshCallboxStatus();
+  }, 20000);
   document.addEventListener('visibilitychange', () => {
-    if (document.visibilityState === 'visible') refreshCallboxStatus();
+    if (document.visibilityState !== 'visible') return;
+    refreshCallboxStatus();
+    connectLiveStatus();
   });
-  window.addEventListener('focus', refreshCallboxStatus);
+  window.addEventListener('focus', () => {
+    refreshCallboxStatus();
+    connectLiveStatus();
+  });
+  window.addEventListener('online', connectLiveStatus);
 })();
