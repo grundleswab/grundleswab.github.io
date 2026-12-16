@@ -220,3 +220,39 @@
   });
   window.addEventListener('online', connectLiveStatus);
 })();
+
+/* Blink the favicon in sync with the main-page logo wink */
+(() => {
+  const icon = document.querySelector('link[rel="icon"]');
+  const mark = document.querySelector('.brand-mark');
+  if (!icon || !mark) return;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  const openHref = icon.getAttribute('href') || '/assets/img/logo-mark.webp';
+  const winkHref = '/assets/img/logo-mark-wink.webp';
+  const CYCLE_MS = 12000;
+  const WINK_START_MS = 0.94 * CYCLE_MS;
+  const WINK_END_MS = 0.975 * CYCLE_MS;
+
+  // Warm the wink icon so the first swap is instant.
+  const warm = new Image();
+  warm.src = winkHref;
+
+  function syncFavicon() {
+    const phase = performance.now() % CYCLE_MS;
+    const winking = phase >= WINK_START_MS && phase < WINK_END_MS;
+    const desired = winking ? winkHref : openHref;
+    if (icon.getAttribute('href') !== desired) {
+      icon.setAttribute('href', desired);
+    }
+    const nextBoundary = winking
+      ? WINK_END_MS
+      : phase < WINK_START_MS
+        ? WINK_START_MS
+        : CYCLE_MS + WINK_START_MS;
+    const delay = Math.max(16, Math.ceil(nextBoundary - phase) + 16);
+    window.setTimeout(syncFavicon, delay);
+  }
+
+  syncFavicon();
+})();

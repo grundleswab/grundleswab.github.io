@@ -231,13 +231,66 @@ button {
 }
 
 .brand-mark {
+  position: relative;
   display: inline-block;
   width: 42px;
   height: 37px;
   flex: none;
+}
+
+.brand-mark::before,
+.brand-mark::after {
+  content: "";
+  position: absolute;
+  inset: 0;
   background-color: var(--logo);
-  -webkit-mask: url("/assets/img/logo-mark.webp") center / contain no-repeat;
-  mask: url("/assets/img/logo-mark.webp") center / contain no-repeat;
+  -webkit-mask-position: center;
+  -webkit-mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  mask-position: center;
+  mask-size: contain;
+  mask-repeat: no-repeat;
+}
+
+.brand-mark::before {
+  -webkit-mask-image: url("/assets/img/logo-mark.webp");
+  mask-image: url("/assets/img/logo-mark.webp");
+  animation: brand-blink-open 12s ease-in-out infinite;
+}
+
+.brand-mark::after {
+  -webkit-mask-image: url("/assets/img/logo-mark-wink.webp");
+  mask-image: url("/assets/img/logo-mark-wink.webp");
+  opacity: 0;
+  animation: brand-blink-wink 12s ease-in-out infinite;
+}
+
+@keyframes brand-blink-open {
+  0%,
+  91%,
+  97%,
+  100% {
+    opacity: 1;
+  }
+
+  93%,
+  95% {
+    opacity: 0;
+  }
+}
+
+@keyframes brand-blink-wink {
+  0%,
+  91%,
+  97%,
+  100% {
+    opacity: 0;
+  }
+
+  93%,
+  95% {
+    opacity: 1;
+  }
 }
 
 .brand-name {
