@@ -492,6 +492,17 @@ button {
     box-shadow 0.12s ease;
 }
 
+.btn-icon {
+  width: 1.05em;
+  height: 1.05em;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
 .btn:active {
   transform: translate(1px, 1px);
 }
