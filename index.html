@@ -37,8 +37,8 @@
     <meta name="theme-color" content="#9bbc0f" media="(prefers-color-scheme: light)" />
     <link rel="icon" href="/assets/img/logo-mark.webp" type="image/webp" />
     <link rel="preload" as="image" href="/assets/img/logo-mark-wink.webp" type="image/webp" />
-    <script src="/assets/theme.js?v=7"></script>
-    <link rel="stylesheet" href="/assets/site.css?v=26" />
+    <script src="/assets/theme.js?v=8"></script>
+    <link rel="stylesheet" href="/assets/site.css?v=27" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -92,23 +92,18 @@
           <a class="nav-concepts" href="#concepts">Concepts</a>
           <a class="nav-instagram" href="https://www.instagram.com/grundleswab/" target="_blank" rel="noreferrer">Instagram ↗</a>
           <a class="nav-github" href="https://github.com/grundleswab" target="_blank" rel="noreferrer">GitHub ↗</a>
-          <span class="theme-controls">
+          <div class="theme-controls">
             <button id="themeToggle" class="theme-toggle" type="button" aria-label="[LIGHT] — Switch to dark mode" title="Switch to dark mode">
               <span id="themeLabel" class="theme-label">[LIGHT]</span>
             </button>
-            <select id="themePreset" class="theme-preset" aria-label="Light mode preset" data-mode="light">
-                <option value="gameboy-light" selected>Game Boy</option>
-                <option value="amber-light">Amber Light</option>
-                <option value="eink-light">E-Ink</option>
-                <option value="oat-light">Oat Latte</option>
-                <option value="teal-light">Terminal Teal</option>
-                <option value="rose-light">Terminal Rose</option>
-                <option value="ember-light">Ember</option>
-                <option value="saffron-light">Saffron</option>
-                <option value="cobalt-light">Cobalt</option>
-                <option value="amethyst-light">Amethyst</option>
-            </select>
-          </span>
+            <div class="theme-menu">
+              <button id="themePresetButton" class="theme-preset-btn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-controls="themePresetList" aria-label="Game Boy — choose light mode theme">
+                <span id="themePresetLabel">Game Boy</span>
+                <span class="theme-preset-caret" aria-hidden="true"></span>
+              </button>
+              <ul id="themePresetList" class="theme-preset-list" role="listbox" aria-label="Light mode presets" hidden></ul>
+            </div>
+          </div>
           <a class="nav-call" href="https://call.swab.party/">
             Callbox
             <span
