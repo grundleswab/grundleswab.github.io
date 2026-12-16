@@ -231,8 +231,8 @@
   const openHref = icon.getAttribute('href') || '/assets/img/logo-mark.webp';
   const winkHref = '/assets/img/logo-mark-wink.webp';
   const CYCLE_MS = 12000;
-  const WINK_START_MS = 0.925 * CYCLE_MS;
-  const WINK_END_MS = 0.96 * CYCLE_MS;
+  const WINK_START_MS = 0.165 * CYCLE_MS;
+  const WINK_END_MS = 0.2 * CYCLE_MS;
 
   // Warm the wink icon so the first swap is instant.
   const warm = new Image();
