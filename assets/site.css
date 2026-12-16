@@ -557,11 +557,14 @@ button {
   text-decoration: underline;
 }
 
-.hero-meta span::before,
-.hero-meta a::before {
+.hero-meta > span:first-child::before {
   content: "+";
   color: var(--accent);
   font-weight: 700;
+}
+
+.hero-meta .hero-meta-dot {
+  color: var(--accent);
 }
 
 .hero-art {
