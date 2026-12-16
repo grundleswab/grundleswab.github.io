@@ -962,12 +962,13 @@ button {
   border-color: var(--line-strong);
   background: transparent;
   color: var(--text-bright);
-  box-shadow: none;
+  box-shadow: 4px 4px 0 var(--line-strong);
 }
 
 .callbox-cta .btn.btn-ghost:hover {
   background: var(--accent);
   color: var(--accent-ink);
+  box-shadow: 5px 5px 0 var(--line-strong);
 }
 
 /* Footer */
