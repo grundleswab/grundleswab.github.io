@@ -655,11 +655,25 @@ button {
 .skills-list {
   padding-left: 1.1em;
   list-style: disc;
+  color: var(--muted);
+  font-weight: 500;
 }
 
-.process-list li + li,
-.skills-list li + li {
+.skills-list li {
+  line-height: 1.45;
+}
+
+.skills-list .skill-items {
+  color: var(--text-bright);
+  font-weight: 700;
+}
+
+.process-list li + li {
   margin-top: 2px;
+}
+
+.skills-list li + li {
+  margin-top: 8px;
 }
 
 /* Project cards */
