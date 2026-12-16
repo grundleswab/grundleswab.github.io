@@ -7,19 +7,21 @@
     <meta name="theme-color" content="#000000" />
     <title>404 — Swab</title>
     <link rel="icon" href="/assets/img/logo-mark.webp" type="image/webp" />
+    <link rel="preload" href="/assets/img/logo-mark-x.webp" as="image" type="image/webp" />
     <link rel="preload" href="/assets/fonts/JetBrainsMono-Regular.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/assets/fonts/JetBrainsMono-Bold.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/assets/fonts/JetBrainsMono-ExtraBold.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="/assets/404.css?v=2" />
+    <link rel="stylesheet" href="/assets/404.css?v=3" />
     <script src="/redirect.js"></script>
   </head>
   <body>
     <main>
-      <img class="logo" src="/assets/img/logo-mark.webp" alt="Swab" />
+      <span class="logo" role="img" aria-label="Swab"></span>
       <p class="code">404 · Not found</p>
       <h1>Lost in the build.</h1>
       <p>This page doesn't exist — it may have moved, or the link might be out of date.</p>
       <a class="return" href="https://swab.party/">← Return to swab.party</a>
     </main>
+    <script src="/assets/404.js?v=1"></script>
   </body>
 </html>
