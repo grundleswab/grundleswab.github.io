@@ -221,50 +221,47 @@
   window.addEventListener('online', connectLiveStatus);
 })();
 
-/* Blink the favicon in sync with the main-page logo wink */
+/* Periodically wink the main-page logo and favicon (JS-driven for cross-browser reliability) */
 (() => {
   const icon = document.querySelector('link[rel="icon"]');
   const mark = document.querySelector('.brand-mark');
   if (!icon || !mark) return;
-  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
   const openHref = icon.getAttribute('href') || '/assets/img/logo-mark.webp';
   const winkHref = '/assets/img/logo-mark-wink.webp';
   const CYCLE_MS = 12000;
-  const WINK_START_MS = 0.165 * CYCLE_MS;
-  const WINK_END_MS = 0.2 * CYCLE_MS;
+  const FIRST_WINK_MS = 2000;
+  const WINK_DURATION_MS = 650;
 
   // Warm the wink icon so the first swap is instant.
   const warm = new Image();
   warm.src = winkHref;
 
-  function winkAnimationPhase() {
-    if (typeof mark.getAnimations === 'function') {
-      const animation = mark
-        .getAnimations({ subtree: true })
-        .find((item) => item.animationName === 'brand-blink-wink');
-      if (animation && Number.isFinite(Number(animation.currentTime))) {
-        return Number(animation.currentTime) % CYCLE_MS;
-      }
+  function setFavicon(href) {
+    if (icon.getAttribute('href') !== href) {
+      icon.setAttribute('href', href);
     }
-    return performance.now() % CYCLE_MS;
   }
 
-  function syncFavicon() {
-    const phase = winkAnimationPhase();
-    const winking = phase >= WINK_START_MS && phase < WINK_END_MS;
-    const desired = winking ? winkHref : openHref;
-    if (icon.getAttribute('href') !== desired) {
-      icon.setAttribute('href', desired);
+  let nextWinkAt = performance.now() + FIRST_WINK_MS;
+  let winkTimer = null;
+
+  function tick() {
+    const now = performance.now();
+    if (now >= nextWinkAt) {
+      mark.classList.add('is-winking');
+      setFavicon(winkHref);
+      window.clearTimeout(winkTimer);
+      winkTimer = window.setTimeout(() => {
+        mark.classList.remove('is-winking');
+        setFavicon(openHref);
+      }, WINK_DURATION_MS);
+      nextWinkAt += CYCLE_MS;
+      while (nextWinkAt <= now) nextWinkAt += CYCLE_MS;
     }
-    const nextBoundary = winking
-      ? WINK_END_MS
-      : phase < WINK_START_MS
-        ? WINK_START_MS
-        : CYCLE_MS + WINK_START_MS;
-    const delay = Math.max(16, Math.ceil(nextBoundary - phase) + 16);
-    window.setTimeout(syncFavicon, delay);
+    const delay = Math.max(16, Math.ceil(nextWinkAt - performance.now()));
+    window.setTimeout(tick, delay);
   }
 
-  syncFavicon();
+  tick();
 })();
